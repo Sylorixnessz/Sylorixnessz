@@ -1,6 +1,8 @@
 # Hi, I'm Ali
 Software · Embedded Systems · Robotics · Cybersecurity
 
+## Tech Stack
+
 ### Languages
 ![C](https://img.shields.io/badge/C-222?logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-222?logo=cplusplus&logoColor=white)
