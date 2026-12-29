@@ -2,9 +2,9 @@
 Software · Embedded Systems · Robotics · Cybersecurity
 
 ## Certificates
-[![LFD126](https://img.shields.io/badge/Linux%20Foundation-Finding%20and%20Fixing%20Vulnerabilities%20Using%20AI%20(LFD126)-222?logo=linuxfoundation&logoColor=white)](certificates/linux-foundation-lfd126.pdf)
+[![LFD126](https://img.shields.io/badge/Linux%20Foundation-Finding%20and%20Fixing%20Vulnerabilities%20Using%20AI%20(LFD126)-222?logo=linuxfoundation&logoColor=white)](https://www.credly.com/badges/137ae98b-719e-4d84-a13e-a38a9178e30e/public_url)
 
-- **Finding and Fixing Vulnerabilities Using AI (LFD126)**, The Linux Foundation / OpenSSF, December 2026
+- **Finding and Fixing Vulnerabilities Using AI (LFD126)**, The Linux Foundation / OpenSSF, December 2026 ([certificate PDF](certificates/linux-foundation-lfd126.pdf))
 
 ## Tech Stack
 
