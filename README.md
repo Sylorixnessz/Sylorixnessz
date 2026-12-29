@@ -47,7 +47,7 @@ Software · Embedded Systems · Robotics · Cybersecurity
 ![Docker](https://img.shields.io/badge/Docker-222?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-222?logo=linux&logoColor=white)
 
-### Interests
+## Interests
 - **Embedded & IoT:** ESP32 projects, custom electronics, hardware prototyping
 - **Robotics:** robotic arms, motion control, computer vision
 - **Cybersecurity:** penetration testing, secure coding, hardware security
