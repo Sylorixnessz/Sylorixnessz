@@ -54,5 +54,4 @@ Software · Embedded Systems · Robotics · Cybersecurity
 - **Web development:** web apps, dashboards, business tools
 - **3D design:** CAD modeling, 3D printing, functional parts
 - **Game development:** 3D games, gameplay mechanics
-- **Homelab:** self-hosting, Linux servers, networking
-- **Aerospace:** model rocketry, avionics
+- **Homelab/Servers:** self-hosting, Linux servers, networking
