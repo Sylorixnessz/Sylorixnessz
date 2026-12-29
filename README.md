@@ -1,6 +1,11 @@
 # Hi, I'm Ali
 Software · Embedded Systems · Robotics · Cybersecurity
 
+## Certificates
+[![LFD126](https://img.shields.io/badge/Linux%20Foundation-Finding%20and%20Fixing%20Vulnerabilities%20Using%20AI%20(LFD126)-222?logo=linuxfoundation&logoColor=white)](certificates/linux-foundation-lfd126.pdf)
+
+- **Finding and Fixing Vulnerabilities Using AI (LFD126)**, The Linux Foundation / OpenSSF, December 2026
+
 ## Tech Stack
 
 ### Languages
